@@ -1,0 +1,5 @@
+{
+  "name": "hello-plugin",
+  "description": "A simple test plugin with one skill",
+  "version": "1.0.0"
+}
