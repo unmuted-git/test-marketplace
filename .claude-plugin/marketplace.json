@@ -6,8 +6,12 @@
   "plugins": [
     {
       "name": "hello-plugin",
-      "source": "./plugins/hello-plugin",
-      "description": "A simple test plugin with one skill"
+      "description": "A simple test plugin with one skill",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/hello"
+      ]
     }
   ]
 }
